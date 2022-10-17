@@ -6,9 +6,7 @@ This project will be about building a simple Rest API with focus on building int
 
 ## 1. Design mock
 
-### Landing page - Main menu
-
-<img width="537" alt="image" src="https://user-images.githubusercontent.com/105478115/196203833-6f978bb6-ced1-4a1a-bef6-5ce45a5dd5ac.png">
+// SOME IMAGES FOR INSPIRATION
 
 ## 2. Desing entities
 
